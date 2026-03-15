@@ -23,6 +23,9 @@ Thumbs.db
 .bun/
 Cargo/registry/
 
+# node_modules
+node_modules/
+
 # IDE
 .vscode/extensions/
 .idea/
