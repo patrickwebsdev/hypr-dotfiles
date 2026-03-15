@@ -2,6 +2,18 @@
 
 Configuración de dotfiles para Arch Linux con Hyprland (Wayland), NVIDIA RTX 3070.
 
+## Specs
+
+- **OS:** Arch Linux x86_64
+- **WM:** Hyprland (Wayland)
+- **CPU:** AMD Ryzen 9 5900X (24) @ 4.95 GHz
+- **GPU:** NVIDIA GeForce RTX 3070 Lite Hash Rate
+- **RAM:** 32 GB
+- **Shell:** Zsh 5.9 + Starship
+- **Display Manager:** SDDM
+- **Theme:** Papirus-Dark [GTK3/4]
+- **Terminal:** Kitty
+
 ## Requisitos
 
 - Arch Linux instalado
@@ -14,10 +26,7 @@ Configuración de dotfiles para Arch Linux con Hyprland (Wayland), NVIDIA RTX 30
 # 1. Clonar el repo
 git clone git@github.com:patrickwebsdev/hypr-dotfiles.git ~/dotfiles
 
-# 2. Editar install.sh con tu usuario de GitHub
-# Cambiar: GITHUB_USER="TU_USUARIO" por tu usuario real
-
-# 3. Ejecutar instalación completa
+# 2. Ejecutar instalación completa
 cd ~/dotfiles
 ./install.sh
 ```
