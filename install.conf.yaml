@@ -28,3 +28,6 @@
     ~/.config/assets: .config/assets
     ~/.config/starship.toml: .config/starship.toml
     ~/.config/pavucontrol.ini: .config/pavucontrol.ini
+
+    # .local directory
+    ~/.local/share/rofi/themes: .local/share/rofi/themes
