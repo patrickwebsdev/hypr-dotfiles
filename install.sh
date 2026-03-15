@@ -116,8 +116,8 @@ sudo pacman -S --noconfirm --needed \
     wireplumber
 
 # ── 8. Zsh + Starship ──────────────────────────────────────
-info "Instalando Zsh y Starship..."
-sudo pacman -S --noconfirm --needed zsh starship
+info "Instalando Zsh, Starship y Node.js..."
+sudo pacman -S --noconfirm --needed zsh starship nodejs npm
 
 # ── 9. Instalar dotbot ────────────────────────────────────
 info "Configurando dotbot..."
@@ -137,6 +137,12 @@ cd "$HOME/dotfiles"
 # ── 11. Ejecutar dotbot para symlinks ────────────────────
 info "Creando symlinks con dotbot..."
 python3 "$DOTBOT_DIR/bin/dotbot" -c install.conf.yaml
+
+# ── 11.1. Instalar dependencias de opencode ────────────────
+info "Instalando dependencias de opencode..."
+if [[ -d "$HOME/.config/opencode" ]] && [[ -f "$HOME/.config/opencode/package.json" ]]; then
+    cd "$HOME/.config/opencode" && npm install
+fi
 
 # ── 12. Habilitar servicios ───────────────────────────────
 info "Habilitando servicios..."
@@ -205,8 +211,7 @@ success "Instalación completada!"
 echo "================================================"
 echo ""
 warn "Recordá:"
-echo "  1. Cambiar GITHUB_USER en install.sh a tu usuario"
-echo "  2. Configurar monitores con nwg-displays"
-echo "  3. Elegir wallpaper y copiar a ~/.config/assets/"
-echo "  4. Reiniciar el sistema"
+echo "  1. Configurar monitores con nwg-displays"
+echo "  2. Elegir wallpaper y copiar a ~/.config/assets/"
+echo "  3. Reiniciar el sistema"
 echo ""
