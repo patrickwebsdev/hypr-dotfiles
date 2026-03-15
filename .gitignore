@@ -1,0 +1,36 @@
+# Dotbot
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SSH Keys (NEVER commit these!)
+.ssh/id_rsa
+.ssh/id_ed25519
+.ssh/id_ecdsa
+.ssh/id_dsa
+
+# History
+.zsh_history
+.bash_history
+
+# Cache
+.cache/
+.local/share/
+.npm/
+.yarn/
+.bun/
+Cargo/registry/
+
+# IDE
+.vscode/extensions/
+.idea/
+
+# Temporary
+*.tmp
+*.bak
+*.swp
+*~
+
+# Private

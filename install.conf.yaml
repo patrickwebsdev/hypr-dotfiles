@@ -1,0 +1,30 @@
+# Dotbot configuration
+# https://github.com/anishathalye/dotbot
+
+- clean: ['~']
+
+- link:
+    # Shell configs
+    ~/.zshrc: .zshrc
+    ~/.zprofile: .zprofile
+    ~/.bashrc: .bashrc
+    ~/.bash_profile: .bash_profile
+    
+    # .config directory
+    ~/.config/hypr: .config/hypr
+    ~/.config/waybar: .config/waybar
+    ~/.config/rofi: .config/rofi
+    ~/.config/kitty: .config/kitty
+    ~/.config/dunst: .config/dunst
+    ~/.config/gtk-3.0: .config/gtk-3.0
+    ~/.config/gtk-4.0: .config/gtk-4.0
+    ~/.config/script: .config/script
+    ~/.config/wireplumber: .config/wireplumber
+    ~/.config/Thunar: .config/Thunar
+    ~/.config/opencode: .config/opencode
+    ~/.config/fastfetch: .config/fastfetch
+    ~/.config/nwg-displays: .config/nwg-displays
+    ~/.config/dconf: .config/dconf
+    ~/.config/assets: .config/assets
+    ~/.config/starship.toml: .config/starship.toml
+    ~/.config/pavucontrol.ini: .config/pavucontrol.ini
