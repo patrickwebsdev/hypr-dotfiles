@@ -44,11 +44,47 @@ cd ~/dotfiles
 - **SDDM** - Display manager
 
 ### Paquetes instalados
-- NVIDIA drivers (nvidia-open-dkms)
-- PipeWire (audio)
-- Zsh + Starship (shell)
-- Browsers: Brave
-- IDE: VS Code
+
+#### Sistema base
+- base-devel, linux-headers, amd-ucode
+- networkmanager, git, wget, curl, vim, nano
+- efibootmgr, os-prober, grub
+- fastfetch, github-cli, openssh
+- docker, docker-compose
+- libcanberra, imagemagick
+
+#### NVIDIA
+- nvidia-open-dkms, nvidia-utils, nvidia-settings
+- libva-nvidia-driver, egl-wayland
+
+#### Entorno gráfico
+- Hyprland, xdg-desktop-portal-hyprland
+- Waybar, Rofi, Wofi
+- Kitty, Dunst, Hyprlock, Hypridle
+- Thunar, SDDM
+- swaybg, grim, slurp
+- polkit-gnome, xsettingsd, pavucontrol
+- qt5-wayland, qt6-wayland, qt6-multimedia-ffmpeg, qt6-virtualkeyboard
+
+#### Temas y fuentes
+- ttf-jetbrains-mono-nerd, noto-fonts-emoji
+- papirus-icon-theme
+- catppuccin-gtk-theme-mocha, bibata-cursor-theme
+
+#### Audio
+- PipeWire, pipewire-alsa, pipewire-pulse, pipewire-jack
+- wireplumber, playerctl, pamixer
+
+#### Desarrollo
+- Zsh, Starship, Node.js, npm
+- PHP, php-fpm, php-gd, php-sodium
+- Composer (AUR)
+
+#### AUR
+- brave-bin, visual-studio-code-bin
+- hyprshot, hyprsome-git, nwg-displays
+- cliphist, ollama
+- ttf-joypixels, grub-theme-vimix
 
 ## Estructura
 
