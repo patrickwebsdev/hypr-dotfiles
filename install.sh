@@ -74,7 +74,8 @@ sudo pacman -S --noconfirm --needed \
     openssh \
     docker \
     docker-compose \
-    libcanberra
+    libcanberra \
+    imagemagick
 
 # ── 5. Drivers NVIDIA ─────────────────────────────────────
 info "Instalando drivers NVIDIA (RTX 3070)..."
