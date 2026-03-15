@@ -68,7 +68,13 @@ sudo pacman -S --noconfirm --needed \
     nano \
     efibootmgr \
     os-prober \
-    grub
+    grub \
+    fastfetch \
+    github-cli \
+    openssh \
+    docker \
+    docker-compose \
+    libcanberra
 
 # ── 5. Drivers NVIDIA ─────────────────────────────────────
 info "Instalando drivers NVIDIA (RTX 3070)..."
@@ -93,6 +99,8 @@ sudo pacman -S --noconfirm --needed \
     polkit-gnome \
     qt5-wayland \
     qt6-wayland \
+    qt6-multimedia-ffmpeg \
+    qt6-virtualkeyboard \
     swaybg \
     grim \
     slurp \
@@ -104,7 +112,9 @@ sudo pacman -S --noconfirm --needed \
     pavucontrol \
     sddm \
     playerctl \
-    wl-clipboard
+    wl-clipboard \
+    pamixer \
+    wlr-randr
 
 # ── 7. Audio ──────────────────────────────────────────────
 info "Instalando audio (PipeWire)..."
@@ -118,6 +128,31 @@ sudo pacman -S --noconfirm --needed \
 # ── 8. Zsh + Starship ──────────────────────────────────────
 info "Instalando Zsh, Starship y Node.js..."
 sudo pacman -S --noconfirm --needed zsh starship nodejs npm
+
+# ── 8.1. Instalar PHP ──────────────────────────────────────
+info "Instalando PHP..."
+sudo pacman -S --noconfirm --needed \
+    php \
+    php-fpm \
+    php-gd \
+    php-sodium
+
+# ── 8.2. Instalar AUR packages ──────────────────────────────
+info "Instalando paquetes AUR..."
+yay -S --noconfirm --needed \
+    brave-bin \
+    visual-studio-code-bin \
+    catppuccin-gtk-theme-mocha \
+    bibata-cursor-theme \
+    cliphist \
+    hyprshot \
+    hyprsome-git \
+    nwg-displays \
+    ollama \
+    ttf-joypixels \
+    grub-theme-vimix \
+    wofi \
+    composer
 
 # ── 9. Instalar dotbot ────────────────────────────────────
 info "Configurando dotbot..."
