@@ -1,5 +1,3 @@
-@theme "/home/patrick/.local/share/rofi/themes/rounded-nord-dark.rasi"
-
 window {
     width: 45%;
 }

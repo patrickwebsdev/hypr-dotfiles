@@ -105,6 +105,6 @@ source $ZSH/oh-my-zsh.sh
 
 eval "$(starship init zsh)"
 # opencode
-export PATH=/home/patrick/.opencode/bin:$PATH
+export PATH=$HOME/.opencode/bin:$PATH
 # Go binaries
 export PATH=$HOME/go/bin:$PATH
