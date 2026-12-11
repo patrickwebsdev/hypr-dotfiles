@@ -7,8 +7,8 @@
     # Shell configs
     ~/.zshrc: .zshrc
     ~/.zprofile: .zprofile
-    ~/.bashrc: .bashrc
-    ~/.bash_profile: .bash_profile
+    #~/.bashrc: .bashrc
+    #~/.bash_profile: .bash_profile
     
     # .config directory
     ~/.config/hypr: .config/hypr
@@ -24,10 +24,7 @@
     ~/.config/opencode: .config/opencode
     ~/.config/fastfetch: .config/fastfetch
     ~/.config/nwg-displays: .config/nwg-displays
-    ~/.config/dconf: .config/dconf
+    #~/.config/dconf: .config/dconf
     ~/.config/assets: .config/assets
     ~/.config/starship.toml: .config/starship.toml
     ~/.config/pavucontrol.ini: .config/pavucontrol.ini
-
-    # .local directory
-    ~/.local/share/rofi/themes: .local/share/rofi/themes

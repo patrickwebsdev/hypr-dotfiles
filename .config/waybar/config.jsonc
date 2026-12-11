@@ -45,15 +45,6 @@
         "active": "●",
         "default": "●",
         "sort-by-number": true
-      },
-      "persistent-workspaces": {
-        "HDMI-A-1": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ]
       }
     },
     "custom/playerctl": {
@@ -202,8 +193,8 @@
       "active-only": false,
       "all-outputs": false,
       "disable-scroll": true,
-      "on-scroll-up": "hyprsome workspace e-1",
-      "on-scroll-down": "hyprsome workspace e+1",
+      "on-scroll-up": "",
+      "on-scroll-down": "",
       "format": "{icon}",
       "on-click": "activate",
       "icon-size": 32,
@@ -211,15 +202,6 @@
         "active": "●",
         "default": "●",
         "sort-by-number": true
-      },
-      "persistent-workspaces": {
-        "HDMI-A-2": [
-          21,
-          22,
-          23,
-          24,
-          25
-        ]
       }
     },
     "custom/playerctl": {

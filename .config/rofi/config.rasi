@@ -1,4 +1,4 @@
-@theme "$HOME/.local/share/rofi/themes/rounded-nord-dark.rasi"
+@theme "~/.config/rofi/rounded-nord-dark.rasi"
 
 window {
     width: 45%;
